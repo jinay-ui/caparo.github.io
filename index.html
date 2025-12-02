@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jinay Jain — Valuations, Financial Modelling & Fundraising Advisory</title>
+  <meta name="description" content="CA & Investment Banking Faculty helping startups and SMEs with investor-ready pitch decks, valuations, financial models and fundraising support. DM ‘Review’ for a free Capital Readiness Review." />
+  <meta name="theme-color" content="#0f172a"/>
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <!-- Simple modern CSS (mobile-first) -->
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4;
+      --accent-dark:#0891b2;
+      --glass: rgba(255,255,255,0.03);
+      --maxw:1100px;
+      --radius:12px;
+      --gap:18px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:
+        linear-gradient(180deg, rgba(2,6,23,1) 0%, rgba(6,10,17,1) 100%);
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px 18px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+    }
+    .wrap{max-width:var(--maxw); width:100%;}
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .brand{display:flex; align-items:center; gap:12px;}
+    .logo{
+      width:56px; height:56px; border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+      display:flex; align-items:center; justify-content:center;
+      font-weight:700; font-size:18px; color:#07203a;
+      box-shadow: 0 6px 18px rgba(6,22,35,0.6);
+    }
+    .name{font-weight:700; font-size:18px; color: #fff;}
+    nav a{color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px}
+    nav a.cta{background:var(--accent); color:#042029; padding:8px 12px; border-radius:8px; font-weight:600}
+    .hero{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border-radius:var(--radius);
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:18px;
+      align-items:center;
+      margin-bottom:22px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    }
+    .hero-inner{display:flex; gap:22px; align-items:center;}
+    .hero-text h1{margin:0 0 8px 0; font-size:26px;}
+    .hero-text p{margin:0; color:var(--muted);}
+    .buttons{margin-top:12px; display:flex; gap:12px;}
+    .btn{background:var(--accent); color:#042029; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:700;}
+    .btn.secondary{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted); font-weight:600}
+    .card-grid{display:grid; grid-template-columns: 1fr; gap:16px;}
+    .card{background:var(--card); padding:18px; border-radius:12px; box-shadow: 0 6px 22px rgba(2,6,23,0.5);}
+    .section-title{font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:8px;}
+    .services{display:grid; grid-template-columns: repeat(1,1fr); gap:12px;}
+    .service{padding:12px; border-radius:10px; background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent); border:1px solid rgba(255,255,255,0.02);}
+    .service h4{margin:0 0 6px 0;}
+    .muted{Color:var(--muted); font-size:14px}
+    .split{display:grid; grid-template-columns:1fr; gap:18px;}
+    .cta-block{display:flex; gap:12px; align-items:center; justify-content:space-between; padding:16px; border-radius:12px; background:var(--glass);}
+    footer{margin-top:28px; color:var(--muted); font-size:13px; text-align:center;}
+    .row{display:flex; gap:12px; align-items:center;}
+    .profile{width:92px; height:92px; border-radius:8px; object-fit:cover; border:2px solid rgba(255,255,255,0.04)}
+    code{background:rgba(255,255,255,0.03); padding:4px 6px; border-radius:6px; color:#cdeaf0}
+    /* responsiveness */
+    @media(min-width:900px){
+      .hero{grid-template-columns: 1fr 380px;}
+      .card-grid{grid-template-columns: 1fr 360px;}
+      .services{grid-template-columns: repeat(2,1fr);}
+      .split{grid-template-columns: 1fr 380px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+
+    <header>
+      <div class="brand">
+        <div class="logo">JJ</div>
+        <div>
+          <div class="name">Jinay Jain</div>
+          <div style="font-size:13px;color:var(--muted)">CA • Investment Banking Faculty</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">How I work</a>
+        <a href="#contact" class="cta">Book a call</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-heading">I help founders & SME owners raise capital with investor-ready financials.</h1>
+          <p class="muted">CA | Investment Banking Faculty — Valuation • Financial Modelling • Fundraising Advisory</p>
+
+          <div class="buttons">
+            <a class="btn" href="#contact">Free Capital Readiness Review</a>
+            <a class="btn secondary" href="#services">See services</a>
+          </div>
+
+          <p style="margin-top:14px;color:var(--muted)">Limited complimentary reviews available each month. DM “Review” on LinkedIn or book a 15-min call.</p>
+        </div>
+
+        <div style="text-align:right;">
+          <!-- Replace with your photo -->
+          <img src="https://images.unsplash.com/photo-1545996124-1b72d02b6d9e?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Jinay Jain" class="profile">
+          <div style="margin-top:8px; color:var(--muted); font-size:13px">Book a 15-min call</div>
+          <div style="margin-top:8px;">
+            <a class="btn" href="#contact">Schedule</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-column main area -->
+    <main style="margin-top:18px; display:grid; gap:16px;">
+      <div class="card-grid">
+        <div class="card">
+          <div class="section-title">About</div>
+          <p>I’m a Chartered Accountant and Investment Banking faculty specialising in valuations, 3-statement financial models and fundraising documentation. I work with early-stage founders and mid-market SMEs to build investor-grade pitch decks, IMs and DRHP-ready financial schedules.</p>
+
+          <div style="height:14px;"></div>
+
+          <div class="section-title">Services</div>
+          <div class="services" id="services">
+            <div class="service">
+              <h4>Valuation Snapshot</h4>
+              <div class="muted">Directional valuation range, 3 comparables & quick notes. (3–4 days)</div>
+            </div>
+            <div class="service">
+              <h4>Pitch Deck & IM</h4>
+              <div class="muted">Investor-ready decks and concise IMs that tell your financial story clearly. (5–10 days)</div>
+            </div>
+            <div class="service">
+              <h4>Financial Modelling</h4>
+              <div class="muted">3-statement models, unit economics, scenario & cap table modelling.</div>
+            </div>
+            <div class="service">
+              <h4>Fundraising Strategy & Outreach</h4>
+              <div class="muted">Targeted investor lists, messaging and pitch support.</div>
+            </div>
+            <div class="service">
+              <h4>Virtual CFO (Retainer)</h4>
+              <div class="muted">Monthly FP&A, KPI dashboards and investor reporting for scaling teams.</div>
+            </div>
+          </div>
+
+          <div style="height:14px;"></div>
+          <div class="section-title">Why founders choose me</div>
+          <ul style="margin:0; padding-left:18px; color:var(--muted)">
+            <li>CA + Investment Banking faculty — deep modelling & valuation skills</li>
+            <li>Fast turnaround (24–72 hrs for small tasks)</li>
+            <li>Client-ready deliverables with confidentiality</li>
+            <li>Founder-friendly pricing and clear process</li>
+          </ul>
+        </div>
+
+        <!-- Right column: CTA, Process, Sample -->
+        <aside>
+          <div class="card">
+            <div class="section-title">How I work</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div><strong>1. Discovery</strong> — 15-min call to understand metrics & goals.</div>
+              <div><strong>2. Data & Model</strong> — build financial model, unit economics & scenarios.</div>
+              <div><strong>3. Deck & IM</strong> — investor-ready materials with clear financial narrative.</div>
+              <div><strong>4. Outreach & Support</strong> — optional investor intros & pitch support.</div>
+            </div>
+
+            <div style="height:14px"></div>
+            <div class="cta-block">
+              <div>
+                <div style="font-weight:700">Free Capital Readiness Review</div>
+                <div class="muted">Limited slots. Quick snapshot + 15-min call.</div>
+              </div>
+              <div>
+                <a class="btn" href="#contact">Claim slot</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <div class="card">
+            <div class="section-title">Sample outcome</div>
+            <p class="muted">Helped an early D2C brand rework its pitch and model — resulted in 3 investor meetings and a committed ₹25L seed interest. (Client available on request)</p>
+            <div style="height:8px"></div>
+            <div style="display:flex; gap:8px; justify-content:space-between;">
+              <div style="font-size:12px; color:var(--muted)"><strong>Pricing (guideline)</strong><br>Valuation ₹7.5k–15k • Deck ₹12k–35k • Fundraise Pack ₹50k–2L</div>
+              <div style="text-align:right">
+                <a class="btn" href="#contact">Get started</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <!-- Calendly embed placeholder -->
+          <div class="card" id="contact">
+            <div class="section-title">Book a 15-minute call</div>
+            <p class="muted">Pick a slot for a discovery call and I’ll send a quick intake form.</p>
+
+            <!-- Calendly inline embed (replace data-url with your Calendly link) -->
+            <div style="margin-top:12px">
+              <div id="calendlyInline" style="min-height:340px; border-radius:10px; overflow:hidden; border:1px solid rgba(255,255,255,0.03)"></div>
+              <noscript style="color:var(--muted)">Please enable JavaScript to view the Calendly booking widget.</noscript>
+            </div>
+
+            <div style="height:12px"></div>
+
+            <div class="muted" style="font-size:13px">Or email: <a href="mailto:contact@yourdomain.com" style="color:var(--accent);">contact@yourdomain.com</a></div>
+            <div style="height:6px"></div>
+            <div class="muted" style="font-size:13px">WhatsApp: <a href="tel:+911234567890" style="color:var(--accent);">+91 12 3456 7890</a></div>
+
+            <div style="height:12px"></div>
+
+            <!-- Simple intake form that opens user's mail client (mailto) -->
+            <form id="intakeForm" onsubmit="return sendMail();">
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <input id="name" type="text" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit">
+                <input id="company" type="text" placeholder="Company / startup" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit">
+                <input id="email" type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit">
+                <input id="raise" type="text" placeholder="How much are you looking to raise? (optional)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit">
+                <textarea id="note" placeholder="One-line on the ask (optional)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit"></textarea>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn" type="submit">Send request</button>
+                  <a class="btn secondary" href="mailto:contact@yourdomain.com">Email directly</a>
+                </div>
+              </div>
+            </form>
+
+            <div id="formFeedback" style="margin-top:10px;color:var(--muted); font-size:13px"></div>
+
+          </div>
+
+        </aside>
+      </div>
+
+      <!-- Footer strip -->
+      <div style="display:flex; gap:12px; flex-direction:column;">
+        <div class="card" style="display:flex; gap:12px; flex-direction:row; align-items:center; justify-content:space-between;">
+          <div>
+            <div style="font-weight:700">Want a quick snapshot?</div>
+            <div class="muted">DM “Review” on LinkedIn or claim a free Capital Readiness Review.</div>
+          </div>
+          <div style="display:flex; gap:10px;">
+            <a class="btn" href="#contact">Claim review</a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/your-linkedin" target="_blank">Connect on LinkedIn</a>
+          </div>
+        </div>
+
+        <footer>
+          © <span id="year"></span> Jinay Jain • Valuation • Modelling • Fundraising Advisory • <span class="muted">Made for founders & SMEs</span>
+        </footer>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Calendly embed script (replace the data-url with your Calendly link) -->
+  <script>
+    // Insert your Calendly scheduling link below (example: https://calendly.com/yourname/15min)
+    const calendlyUrl = "https://calendly.com/YOUR_CALENDLY_LINK/15min";
+    // Load Calendly inline widget
+    (function(){
+      const container = document.getElementById('calendlyInline');
+      if(!calendlyUrl || calendlyUrl.includes("YOUR_CALENDLY_LINK")){
+        container.innerHTML = '<div style="padding:20px;color:var(--muted)">Replace the <code>calendlyUrl</code> variable in the HTML with your Calendly link to enable bookings.</div>';
+        return;
+      }
+      const iframe = document.createElement('iframe');
+      iframe.src = calendlyUrl + "?hide_event_type_details=1&hide_gdpr_banner=1";
+      iframe.style.border = "0";
+      iframe.style.width = "100%";
+      iframe.style.height = "420px";
+      container.appendChild(iframe);
+    })();
+  </script>
+
+  <!-- Simple mailto intake function -->
+  <script>
+    function sendMail(){
+      const name = document.getElementById('name').value || '';
+      const company = document.getElementById('company').value || '';
+      const email = document.getElementById('email').value || '';
+      const raise = document.getElementById('raise').value || '';
+      const note = document.getElementById('note').value || '';
+      const to = "contact@yourdomain.com"; // <-- replace with your email
+      const subject = encodeURIComponent("Capital Readiness Request from " + name + (company ? " / " + company : ""));
+      const body = encodeURIComponent(
+        "Name: " + name + "\n" +
+        "Company: " + company + "\n" +
+        "Email: " + email + "\n" +
+        "Raise target: " + raise + "\n\n" +
+        "Note: " + note + "\n\n" +
+        "Source: Website contact form"
+      );
+      const mailto = "mailto:" + to + "?subject=" + subject + "&body=" + body;
+      // open mail client
+      window.location.href = mailto;
+      document.getElementById('formFeedback').textContent = "Opening mail client — if nothing opens, please email contact@yourdomain.com directly.";
+      return false; // prevent default
+    }
+
+    // set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Optional: Google Analytics placeholder -->
+  <!-- Replace 'GA_MEASUREMENT_ID' with your GA4 ID if you want analytics -->
+  <script>
+    /* paste your GA4 snippet here if you have one, example:
+    (function(w,d,s,l,i){...})(window,document,'script','dataLayer','GA_MEASUREMENT_ID');
+    */
+  </script>
+
+</body>
+</html>
